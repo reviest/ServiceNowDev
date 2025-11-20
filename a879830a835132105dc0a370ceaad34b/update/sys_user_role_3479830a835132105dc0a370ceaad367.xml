@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_user_role">
+    <sys_user_role action="INSERT_OR_UPDATE">
+        <assignable_by/>
+        <can_delegate>true</can_delegate>
+        <description>Default user role</description>
+        <elevated_privilege>false</elevated_privilege>
+        <grantable>true</grantable>
+        <includes_roles/>
+        <name>x_996426_allocat_0.at_user</name>
+        <scoped_admin>false</scoped_admin>
+        <suffix>at_user</suffix>
+        <sys_class_name>sys_user_role</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-20 16:07:37</sys_created_on>
+        <sys_id>3479830a835132105dc0a370ceaad367</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_996426_allocat_0.at_user</sys_name>
+        <sys_package display_value="Allocation tracker" source="x_996426_allocat_0">a879830a835132105dc0a370ceaad34b</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Allocation tracker">a879830a835132105dc0a370ceaad34b</sys_scope>
+        <sys_update_name>sys_user_role_3479830a835132105dc0a370ceaad367</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-20 16:07:37</sys_updated_on>
+    </sys_user_role>
+</record_update>
